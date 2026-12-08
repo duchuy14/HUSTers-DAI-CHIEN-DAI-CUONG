@@ -1,6 +1,14 @@
 # ==========================================
-# Maven build & generated files
+# VS Code
 # ==========================================
+.vscode/
+**/.vscode/
+*.code-workspace
+
+# ==========================================
+# Maven build & generated files (/target)
+# ==========================================
+/target/
 target/
 **/target/
 pom.xml.tag
@@ -26,9 +34,8 @@ hs_err_pid*
 replay_pid*
 
 # ==========================================
-# IDE & environment files
+# Other IDEs, environment & OS files
 # ==========================================
-.vscode/
 .idea/
 *.iml
 *.ipr
