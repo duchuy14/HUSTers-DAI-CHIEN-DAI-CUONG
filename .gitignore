@@ -1,0 +1,44 @@
+# ==========================================
+# Maven build & generated files
+# ==========================================
+target/
+**/target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# ==========================================
+# Compiled Java & logs
+# ==========================================
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.log
+hs_err_pid*
+replay_pid*
+
+# ==========================================
+# IDE & environment files
+# ==========================================
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+.classpath
+.project
+.settings/
+.factorypath
+.env
+.env.*
+.DS_Store
+Thumbs.db
