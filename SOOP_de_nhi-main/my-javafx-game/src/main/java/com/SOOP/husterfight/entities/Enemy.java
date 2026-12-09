@@ -4,10 +4,10 @@
  *        chuyển sang Phase 2 khi máu <= 50% và bắn đạn về phía người chơi.
  * Dependencies: entities.Entity, entities.Player, entities.Bullet, core.Constants, utils.AssetManager.
  */
-package com.yourname.game.entities;
+package com.SOOP.husterfight.entities;
 
-import com.yourname.game.core.Constants;
-import com.yourname.game.utils.AssetManager;
+import com.SOOP.husterfight.core.Constants;
+import com.SOOP.husterfight.utils.AssetManager;
 import javafx.geometry.Rectangle2D;
 import javafx.scene.canvas.GraphicsContext;
 import javafx.scene.image.Image;

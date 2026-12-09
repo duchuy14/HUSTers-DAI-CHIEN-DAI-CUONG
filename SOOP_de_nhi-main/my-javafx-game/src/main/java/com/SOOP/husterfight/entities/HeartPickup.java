@@ -6,11 +6,11 @@
  *        - DESTROYING: chạy hoạt ảnh vỡ/biến mất (6 frame) khi hết 5 giây hoặc sau khi Player ăn (+8 HP).
  * Dependencies: core.Constants, entities.Entity, entities.Player, utils.AssetManager, utils.Collision.
  */
-package com.yourname.game.entities;
+package com.SOOP.husterfight.entities;
 
-import com.yourname.game.core.Constants;
-import com.yourname.game.utils.AssetManager;
-import com.yourname.game.utils.Collision;
+import com.SOOP.husterfight.core.Constants;
+import com.SOOP.husterfight.utils.AssetManager;
+import com.SOOP.husterfight.utils.Collision;
 import javafx.scene.canvas.GraphicsContext;
 import javafx.scene.image.Image;
 import javafx.scene.paint.Color;

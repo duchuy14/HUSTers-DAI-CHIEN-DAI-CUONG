@@ -2,9 +2,9 @@
  * Công dụng: Điểm khởi chạy phụ (entry point) gọi MainApp.main(args) để tránh lỗi JavaFX runtime
  *            khi chạy trực tiếp từ IDE hoặc đóng gói file JAR.
  * Lưu ý: Không kế thừa javafx.application.Application trong class này.
- * Dependencies: com.yourname.game.MainApp.
+ * Dependencies: com.SOOP.husterfight.MainApp.
  */
-package com.yourname.game;
+package com.SOOP.husterfight;
 
 public class Launcher {
 

@@ -4,11 +4,11 @@
  *            chưa qua Map 1), Menu tạm dừng (ESC) và màn hình Kết thúc.
  * Dependencies: core.Constants, core.GameState, utils.AssetManager, javafx.geometry.Rectangle2D.
  */
-package com.yourname.game.ui;
+package com.SOOP.husterfight.ui;
 
-import com.yourname.game.core.Constants;
-import com.yourname.game.core.GameState;
-import com.yourname.game.utils.AssetManager;
+import com.SOOP.husterfight.core.Constants;
+import com.SOOP.husterfight.core.GameState;
+import com.SOOP.husterfight.utils.AssetManager;
 
 import javafx.geometry.Rectangle2D;
 import javafx.scene.canvas.GraphicsContext;

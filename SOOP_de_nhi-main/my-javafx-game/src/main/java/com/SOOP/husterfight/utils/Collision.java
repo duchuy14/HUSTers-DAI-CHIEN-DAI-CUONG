@@ -3,9 +3,9 @@
  * Lưu ý: Dùng getHitbox() của từng thực thể để hỗ trợ hitbox thu nhỏ riêng (ví dụ Boss nhỏ hơn 1.5x).
  * Dependencies: entities.Entity, javafx.geometry.Rectangle2D.
  */
-package com.yourname.game.utils;
+package com.SOOP.husterfight.utils;
 
-import com.yourname.game.entities.Entity;
+import com.SOOP.husterfight.entities.Entity;
 import javafx.geometry.Rectangle2D;
 
 public final class Collision {

@@ -3,7 +3,7 @@
  * Lưu ý: Giữ nguyên enum gọn nhẹ và không phụ thuộc JavaFX UI để dễ test bằng JUnit 5 (GameStateTest).
  * Dependencies: Không phụ thuộc package khác.
  */
-package com.yourname.game.core;
+package com.SOOP.husterfight.core;
 
 public enum GameState {
     /** Màn hình Menu chính (Chơi, Chọn Map, Thoát). */

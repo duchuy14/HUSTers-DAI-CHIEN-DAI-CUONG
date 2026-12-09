@@ -4,9 +4,9 @@
  *        trạng thái (state) và hitbox hình chữ nhật để kiểm tra va chạm.
  * Dependencies: javafx.geometry.Rectangle2D, javafx.scene.canvas.GraphicsContext, core.Constants.
  */
-package com.yourname.game.entities;
+package com.SOOP.husterfight.entities;
 
-import com.yourname.game.core.Constants;
+import com.SOOP.husterfight.core.Constants;
 import javafx.geometry.Rectangle2D;
 import javafx.scene.canvas.GraphicsContext;
 

@@ -5,10 +5,10 @@
  *        - Phát nổ (`ACTIVE`): phát animation 6 frame cho ô tâm và 4 ô kề cạnh (trên, dưới, trái, phải), gây sát thương khi Player chạm vào.
  * Dependencies: core.Constants, entities.Player, utils.AssetManager, javafx.geometry.Rectangle2D, javafx.scene.canvas.GraphicsContext.
  */
-package com.yourname.game.entities;
+package com.SOOP.husterfight.entities;
 
-import com.yourname.game.core.Constants;
-import com.yourname.game.utils.AssetManager;
+import com.SOOP.husterfight.core.Constants;
+import com.SOOP.husterfight.utils.AssetManager;
 import javafx.geometry.Rectangle2D;
 import javafx.scene.canvas.GraphicsContext;
 import javafx.scene.image.Image;

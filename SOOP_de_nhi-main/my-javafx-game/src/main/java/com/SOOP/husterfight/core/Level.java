@@ -7,18 +7,18 @@
  *          và mặt đất lava gây mất máu từ từ khi đứng xuống.
  * Dependencies: entities.*, core.Constants, utils.AssetManager, javafx.geometry.Rectangle2D.
  */
-package com.yourname.game.core;
+package com.SOOP.husterfight.core;
 
-import com.yourname.game.entities.BossDaiSo;
-import com.yourname.game.entities.BossGiaiTich;
-import com.yourname.game.entities.Bullet;
-import com.yourname.game.entities.Enemy;
-import com.yourname.game.entities.Entity;
-import com.yourname.game.entities.HeartPickup;
-import com.yourname.game.entities.MatrixExplosionHazard;
-import com.yourname.game.entities.Player;
-import com.yourname.game.entities.TanHazard;
-import com.yourname.game.utils.AssetManager;
+import com.SOOP.husterfight.entities.BossDaiSo;
+import com.SOOP.husterfight.entities.BossGiaiTich;
+import com.SOOP.husterfight.entities.Bullet;
+import com.SOOP.husterfight.entities.Enemy;
+import com.SOOP.husterfight.entities.Entity;
+import com.SOOP.husterfight.entities.HeartPickup;
+import com.SOOP.husterfight.entities.MatrixExplosionHazard;
+import com.SOOP.husterfight.entities.Player;
+import com.SOOP.husterfight.entities.TanHazard;
+import com.SOOP.husterfight.utils.AssetManager;
 import javafx.geometry.Rectangle2D;
 import javafx.scene.canvas.GraphicsContext;
 import javafx.scene.image.Image;

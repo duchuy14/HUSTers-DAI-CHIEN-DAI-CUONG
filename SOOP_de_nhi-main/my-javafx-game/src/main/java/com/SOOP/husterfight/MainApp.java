@@ -4,11 +4,11 @@
  * Lưu ý: Dùng Canvas duy nhất đặt trong StackPane nền đen để khi resize cửa sổ vẫn giữ chuẩn 16:9 mượt mà.
  * Dependencies: javafx.application.Application, core.Constants, core.GameLoop, utils.AssetManager.
  */
-package com.yourname.game;
+package com.SOOP.husterfight;
 
-import com.yourname.game.core.Constants;
-import com.yourname.game.core.GameLoop;
-import com.yourname.game.utils.AssetManager;
+import com.SOOP.husterfight.core.Constants;
+import com.SOOP.husterfight.core.GameLoop;
+import com.SOOP.husterfight.utils.AssetManager;
 import javafx.application.Application;
 import javafx.geometry.Point2D;
 import javafx.scene.Scene;

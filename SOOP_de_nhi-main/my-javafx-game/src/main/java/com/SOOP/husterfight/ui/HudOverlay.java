@@ -4,13 +4,13 @@
  * Lưu ý: Cập nhật nhẹ nhàng mỗi frame ngay trên GraphicsContext, không tạo Node JavaFX thừa.
  * Dependencies: core.Constants, core.Level, entities.Player, entities.Enemy, javafx.geometry.Rectangle2D.
  */
-package com.yourname.game.ui;
+package com.SOOP.husterfight.ui;
 
-import com.yourname.game.core.Constants;
-import com.yourname.game.core.Level;
-import com.yourname.game.entities.Enemy;
-import com.yourname.game.entities.Player;
-import com.yourname.game.utils.AssetManager;
+import com.SOOP.husterfight.core.Constants;
+import com.SOOP.husterfight.core.Level;
+import com.SOOP.husterfight.entities.Enemy;
+import com.SOOP.husterfight.entities.Player;
+import com.SOOP.husterfight.utils.AssetManager;
 import javafx.geometry.Rectangle2D;
 import javafx.scene.canvas.GraphicsContext;
 import javafx.scene.paint.Color;

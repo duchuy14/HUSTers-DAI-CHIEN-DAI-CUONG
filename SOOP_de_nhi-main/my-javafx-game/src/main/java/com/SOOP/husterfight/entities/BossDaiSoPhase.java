@@ -4,7 +4,7 @@
  *        để nhiều người làm song song từng Phase mà không bị merge conflict.
  * Dependencies: entities.BossDaiSo, entities.Player, entities.Bullet, entities.MatrixExplosionHazard, entities.TanHazard, javafx.geometry.Rectangle2D, javafx.scene.canvas.GraphicsContext.
  */
-package com.yourname.game.entities;
+package com.SOOP.husterfight.entities;
 
 import javafx.geometry.Rectangle2D;
 import javafx.scene.canvas.GraphicsContext;

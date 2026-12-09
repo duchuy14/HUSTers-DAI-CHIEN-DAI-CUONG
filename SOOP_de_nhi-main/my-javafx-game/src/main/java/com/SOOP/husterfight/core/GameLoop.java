@@ -4,17 +4,17 @@
  * Lưu ý: Tính deltaTime theo giây để tốc độ game ổn định trên mọi màn hình (60Hz/120Hz/144Hz).
  * Dependencies: javafx.animation.AnimationTimer, core.*, entities.*, ui.*, utils.Collision.
  */
-package com.yourname.game.core;
+package com.SOOP.husterfight.core;
 
-import com.yourname.game.entities.Bullet;
-import com.yourname.game.entities.Enemy;
-import com.yourname.game.entities.HeartPickup;
-import com.yourname.game.entities.MatrixExplosionHazard;
-import com.yourname.game.entities.Player;
-import com.yourname.game.entities.TanHazard;
-import com.yourname.game.ui.HudOverlay;
-import com.yourname.game.ui.MenuView;
-import com.yourname.game.utils.Collision;
+import com.SOOP.husterfight.entities.Bullet;
+import com.SOOP.husterfight.entities.Enemy;
+import com.SOOP.husterfight.entities.HeartPickup;
+import com.SOOP.husterfight.entities.MatrixExplosionHazard;
+import com.SOOP.husterfight.entities.Player;
+import com.SOOP.husterfight.entities.TanHazard;
+import com.SOOP.husterfight.ui.HudOverlay;
+import com.SOOP.husterfight.ui.MenuView;
+import com.SOOP.husterfight.utils.Collision;
 import javafx.animation.AnimationTimer;
 import javafx.application.Platform;
 import javafx.scene.canvas.GraphicsContext;

@@ -4,10 +4,10 @@
  *        sau đó chuyển sang trạng thái kích hoạt (`ACTIVE`) gây mất máu khi nhân vật chạm vào.
  * Dependencies: core.Constants, entities.Player, javafx.scene.canvas.GraphicsContext.
  */
-package com.yourname.game.entities;
+package com.SOOP.husterfight.entities;
 
-import com.yourname.game.core.Constants;
-import com.yourname.game.utils.AssetManager;
+import com.SOOP.husterfight.core.Constants;
+import com.SOOP.husterfight.utils.AssetManager;
 import javafx.scene.canvas.GraphicsContext;
 import javafx.scene.image.Image;
 import javafx.scene.paint.Color;

@@ -18,7 +18,7 @@ my-javafx-game/
 └── src/
     ├── main/
     │   ├── java/
-    │   │   └── com/yourname/game/
+    │   │   └── com/SOOP/husterfight/
     │   │       ├── Launcher.java              # Entry point phụ gọi MainApp.main(args)
     │   │       ├── MainApp.java               # Khởi tạo Stage/Scene/Canvas, resize 16:9 (min-max), bắt phím/chuột
     │   │       ├── core/
@@ -48,7 +48,7 @@ my-javafx-game/
     │
     └── test/
         ├── java/
-        │   └── com/yourname/game/
+        │   └── com/SOOP/husterfight/
         │       ├── core/
         │       │   └── GameStateTest.java     # Unit test chuyển trạng thái GameState
         │       ├── entities/

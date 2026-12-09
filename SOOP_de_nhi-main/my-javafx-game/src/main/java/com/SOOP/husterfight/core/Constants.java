@@ -3,7 +3,7 @@
  * Lưu ý: Chỉ chứa các hằng số `public static final` để dễ cân bằng game ở một nơi duy nhất mà không cần sửa logic bên trong class.
  * Dependencies: Không phụ thuộc package khác.
  */
-package com.yourname.game.core;
+package com.SOOP.husterfight.core;
 
 public final class Constants {
 

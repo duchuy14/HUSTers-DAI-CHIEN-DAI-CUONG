@@ -3,9 +3,9 @@
  * Lưu ý: Đã bỏ qua cơ chế nhận thưởng theo yêu cầu, chỉ giữ lại các thuộc tính và phương thức theo UML.
  * Dependencies: core.Constants, java.util.HashMap, java.util.Map.
  */
-package com.yourname.game.entities;
+package com.SOOP.husterfight.entities;
 
-import com.yourname.game.core.Constants;
+import com.SOOP.husterfight.core.Constants;
 import java.util.HashMap;
 import java.util.Map;
 

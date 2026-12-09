@@ -3,9 +3,9 @@
  * Lưu ý: Nên tải trước tài nguyên để tránh giật lag trong quá trình chơi; hỗ trợ tạo ảnh phủ đỏ khi dính sát thương.
  * Dependencies: javafx.scene.image.Image, javafx.scene.image.PixelReader/PixelWriter/WritableImage, javafx.scene.text.Font.
  */
-package com.yourname.game.utils;
+package com.SOOP.husterfight.utils;
 
-import com.yourname.game.core.Constants;
+import com.SOOP.husterfight.core.Constants;
 import java.io.InputStream;
 import java.util.HashMap;
 import java.util.Map;
