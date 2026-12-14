@@ -20,11 +20,11 @@ import javafx.scene.text.Font;
 public final class AssetManager {
 
     private static final Map<String, Image> images = new HashMap<>();
-    private static final Map<String, Image> redTintedImages = new HashMap<>();
-    private static final Map<String, String> loadedFontFamilies = new HashMap<>();
+    private static final Map<String, Image> redTintedImages = new HashMap<>(); // phủ đỏ
+    private static final Map<String, String> loadedFontFamilies = new HashMap<>(); //check done font?
     private static final Map<String, Font> fonts = new HashMap<>();
 
-    private AssetManager() {
+    private AssetManager() { //ngăn ko cho kế thừa or khởi tạo
     }
 
     // =========================================================================
@@ -57,7 +57,7 @@ public final class AssetManager {
     public static Image getRedTintedImage(String path) {
         if (redTintedImages.containsKey(path)) {
             return redTintedImages.get(path);
-        }
+        } // quá lười đấy
         Image base = getImage(path);
         if (base == null || base.getPixelReader() == null) {
             redTintedImages.put(path, null);
